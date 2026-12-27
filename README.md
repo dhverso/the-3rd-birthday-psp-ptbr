@@ -4,11 +4,11 @@
 
 ![Idioma](https://img.shields.io/badge/idioma-Portugu%C3%AAs%20(BR)-009c3b)
 ![Plataforma](https://img.shields.io/badge/plataforma-PSP-ce181e)
-![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-Europa-555)
+![Versão do jogo](https://img.shields.io/badge/vers%C3%A3o%20do%20jogo-Europa%20%7C%20USA-555)
 ![Release](https://img.shields.io/github/v/release/dhverso/the-3rd-birthday-psp-ptbr?include_prereleases&label=patch)
 ![Uso](https://img.shields.io/badge/uso-n%C3%A3o--comercial-c0392b)
 
-Tradução de fã do **The 3rd Birthday** (PSP, versão europeia).
+Tradução de fã do **The 3rd Birthday** (PSP, versões europeia e americana).
 **Tradução completa para o português do Brasil**, com história, diálogos, rádio, menus, armas, habilidades, arquivos,
 tutoriais e imagens com texto em português.
 
@@ -30,8 +30,8 @@ fim desta página).*
 
 ## 📥 Download
 
-**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). Dentro do zip vem o patch (`.xdelta`)
-e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
+**[⬇️ Baixar a tradução](../../releases/latest)** (página da versão mais recente). Dentro do zip vêm dois patches (`.xdelta`),
+um para a versão europeia e outro para a americana, e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
 
 ## 🎮 O que foi traduzido
 
@@ -64,32 +64,32 @@ e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
 
 ## 💿 O que você precisa
 
-- A sua **própria cópia** do jogo, versão **europeia** de PSP (ULES-01513), em formato `.iso`. **Este projeto não distribui o jogo.**
+- A sua **própria cópia** do jogo, versão **europeia** (ULES-01513) ou **americana** (ULUS-10567) de PSP, em formato `.iso`. **Este projeto não distribui o jogo.**
 - O emulador **[PPSSPP](https://www.ppsspp.org)**. A tradução foi feita e testada nele e **não foi testada num PSP de
   verdade**.
 
-Confira se a sua ISO é a certa (sem modificação):
+Confira qual é a sua ISO (sem modificação) e use o patch dela. A japonesa não serve.
 
-| | |
-|---|---|
-| CRC32 | `80BA851C` |
-| MD5 | `d7c2309da1fb349b8dfce11f1b6c90a7` |
-| SHA-1 | `6112aa5d52c018c894a0d29be70018e2af1d63eb` |
-| Tamanho | 1.467.547.648 bytes |
+| | Europeia | Americana |
+|---|---|---|
+| Patch | termina em `_Europa.xdelta` | termina em `_USA.xdelta` |
+| CRC32 | `80BA851C` | `0C98CD59` |
+| MD5 | `d7c2309da1fb349b8dfce11f1b6c90a7` | `47a7cb8e9e73d8aabef8139db7ee522b` |
+| SHA-1 | `6112aa5d52c018c894a0d29be70018e2af1d63eb` | `36918618e23ca87c2fa5a4d921f0517735355f26` |
+| Tamanho | 1.467.547.648 bytes | 1.467.547.648 bytes |
 
 ## 💾 Instalação
 
-Aplique o `.xdelta` na sua ISO europeia. O resultado é uma ISO nova, um pouco maior; guarde a original.
+Aplique na sua ISO o `.xdelta` da versão dela. O resultado é uma ISO nova, um pouco maior; guarde a original.
 
 - **🖥️ No PC:** use o [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher): em *Original file* escolha a sua
-  ISO, em *XDelta patch* escolha o `.xdelta` e clique em *Apply patch*. Ele grava por cima do arquivo escolhido, então
+  ISO, em *XDelta patch* escolha o `.xdelta` da sua versão e clique em *Apply patch*. Ele grava por cima do arquivo escolhido, então
   **trabalhe numa cópia** da ISO.
 - **⌨️ Pela linha de comando:** `xdelta3 -d -s "original.iso" ARQUIVO.xdelta "The 3rd Birthday PT-BR.iso"` (troque `ARQUIVO.xdelta` pelo nome do
   arquivo que veio no zip)
 - **🎮 Onde jogar:** abra a ISO nova no PPSSPP. No PPSSPP do celular, aplique o patch no computador e copie a ISO nova para o
   celular (a tradução não foi testada no celular).
-- **Para atualizar** a partir de uma versão anterior, aplique o patch novo na **ISO europeia original**, não na já
-  traduzida.
+- **Para atualizar** a partir de uma versão anterior, aplique o patch novo na **ISO original**, não na já traduzida.
 
 ## 🔒 Segurança
 
@@ -97,14 +97,14 @@ Aplique o `.xdelta` na sua ISO europeia. O resultado é uma ISO nova, um pouco m
 - Faça backup do seu save antes de jogar.
 - O programa do jogo (`EBOOT.BIN`) fica igual ao original. Só mudam os arquivos de dados com os textos, as fontes, as
   imagens e os vídeos dos títulos.
-- **RetroAchievements:** o código que identifica o jogo continua igual ao do original europeu
-  (`9224560b2495bc128136d5493349dc5c`).
+- **RetroAchievements:** o código que identifica o jogo continua igual ao do original
+  (europeia: `9224560b2495bc128136d5493349dc5c`; americana: `445a3fbafe8b1fd470dcaacaa7cdebff`).
 
 ## ❓ Não funcionou?
 
 | Sintoma | Causa provável |
 |---|---|
-| O programa diz que o arquivo não confere | A ISO não é a europeia sem modificação, ou já está traduzida. Confira o CRC32 ou o MD5 acima. Se deu erro, apague o arquivo incompleto que sobrou. |
+| O programa diz que o arquivo não confere | O patch é o da outra versão, ou a ISO foi modificada ou já está traduzida. Confira o CRC32 ou o MD5 acima. Se deu erro, apague o arquivo incompleto que sobrou. |
 | O seu jogo está em `.cso` ou `.chd` | O patch não aplica direto nesses formatos. Converta para `.iso`, confira o CRC32 e só então aplique. |
 | Textos em inglês ou letras trocadas | Você carregou um *save state* do emulador. Feche o jogo, abra de novo e continue pelo save feito no próprio jogo. |
 | Travamento ou tela preta | Abra uma issue dizendo onde aconteceu e em qual aparelho ou emulador. |

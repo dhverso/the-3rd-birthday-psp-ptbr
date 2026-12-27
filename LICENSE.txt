@@ -10,7 +10,7 @@ Termos de uso
    - não distribua o jogo nem arquivos originais dele;
    - mantenha os créditos e este aviso ao redistribuí-la.
 
-3. Para usar a tradução, é preciso ter a sua própria cópia do jogo original (PSP, versão europeia). O pacote
+3. Para usar a tradução, é preciso ter a sua própria cópia do jogo original (PSP, versão europeia ou americana). O pacote
    contém só as diferenças da tradução e não funciona sem o jogo.
 
 4. The 3rd Birthday e todos os nomes, marcas, personagens e conteúdos do jogo pertencem aos seus donos (© SQUARE ENIX).
