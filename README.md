@@ -67,6 +67,9 @@ um para a versão europeia e outro para a americana, e um guia `LEIA-ME.txt`. Co
 - A sua **própria cópia** do jogo, versão **europeia** (ULES-01513) ou **americana** (ULUS-10567) de PSP, em formato `.iso`. **Este projeto não distribui o jogo.**
 - O emulador **[PPSSPP](https://www.ppsspp.org)**. A tradução foi feita e testada nele e **não foi testada num PSP de
   verdade**.
+- **No PC, sem emulador (opcional):** a versão **americana** traduzida também abre no
+  [the-3rd-birthday-recomp](https://github.com/BasedYuki/the-3rd-birthday-recomp), um port de fã para Windows, testado aqui
+  no começo do jogo, na versão 0.9.32. Ele ainda está em desenvolvimento e pode ter defeitos próprios.
 
 Confira qual é a sua ISO (sem modificação) e use o patch dela. A japonesa não serve.
 
@@ -89,6 +92,8 @@ Aplique na sua ISO o `.xdelta` da versão dela. O resultado é uma ISO nova, um 
   arquivo que veio no zip)
 - **🎮 Onde jogar:** abra a ISO nova no PPSSPP. No PPSSPP do celular, aplique o patch no computador e copie a ISO nova para o
   celular (a tradução não foi testada no celular).
+- **🖥️ No port para Windows:** aplique o patch `_USA.xdelta` na ISO americana, escolha a ISO nova no programa do port, clique em
+  *Prepare game* e depois em *Play*. Os menus do próprio port ficam em inglês.
 - **Para atualizar** a partir de uma versão anterior, aplique o patch novo na **ISO original**, não na já traduzida.
 
 ## 🔒 Segurança
