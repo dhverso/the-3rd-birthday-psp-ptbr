@@ -96,12 +96,15 @@ Aplique o `.xdelta` na sua ISO europeia. O resultado é uma ISO nova, um pouco m
 - Faça backup do seu save antes de jogar.
 - O programa do jogo (`EBOOT.BIN`) fica igual ao original. Só mudam os arquivos de dados com os textos, as fontes, as
   imagens e os vídeos dos títulos.
+- **RetroAchievements:** o código que identifica o jogo continua igual ao do original europeu
+  (`9224560b2495bc128136d5493349dc5c`).
 
 ## ❓ Não funcionou?
 
 | Sintoma | Causa provável |
 |---|---|
-| O programa diz que o arquivo não confere | A ISO não é a europeia sem modificação, ou já está traduzida. Confira o CRC32 ou o MD5 acima. |
+| O programa diz que o arquivo não confere | A ISO não é a europeia sem modificação, ou já está traduzida. Confira o CRC32 ou o MD5 acima. Se deu erro, apague o arquivo incompleto que sobrou. |
+| O seu jogo está em `.cso` ou `.chd` | O patch não aplica direto nesses formatos. Converta para `.iso`, confira o CRC32 e só então aplique. |
 | Textos em inglês ou letras trocadas | Você carregou um *save state* do emulador. Feche o jogo, abra de novo e continue pelo save feito no próprio jogo. |
 | Travamento ou tela preta | Abra uma issue dizendo onde aconteceu e em qual aparelho ou emulador. |
 
