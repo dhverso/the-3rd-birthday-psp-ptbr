@@ -25,7 +25,7 @@ fim desta página).*
 | Tela inicial | Conversa na sede |
 | ![Missão](imagens/fotos/03.jpg) | ![Menu](imagens/fotos/04.jpg) |
 | Missão | Menu |
-| ![Título de episódio](imagens/fotos/05.jpg) | ![Hiperenergia](imagens/fotos/06.jpg) |
+| ![Título de episódio](imagens/fotos/07.jpg) | ![Hiperenergia](imagens/fotos/06.jpg) |
 | Título de episódio | Hiperenergia |
 
 ## 📥 Download
