@@ -54,6 +54,7 @@ e um guia `LEIA-ME.txt`. Como aplicar: veja **💾 Instalação** abaixo.
 | O quê | Por quê |
 |---|---|
 | Nomes próprios (Aya, Hyde, Maeda…) e "Overdive" | São nomes. |
+| Códigos e nomes próprios das armas (AC-89, Blaze Edge, Berserker…) | São modelos e nomes. O tipo e a descrição de cada arma estão em português. |
 | Vozes | Continuam em inglês, com as legendas em português. |
 | Logotipo, direitos autorais e créditos | Arte e marcas registradas. |
 | Títulos das músicas | São os nomes das faixas. |
